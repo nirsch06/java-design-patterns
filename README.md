@@ -24,6 +24,11 @@ flowchart LR
 
 `App` is also a simple **Facade**: one class that gives access to all the services. The code follows the SOLID principles.
 
+## UML diagrams
+
+The [`uml`](uml) folder has the class, sequence, state and use case diagrams.
+They show the design before the Factory, Decorator and Singleton classes were added.
+
 ## Example
 
 `./gradlew run` prints the results and then the shared log:
